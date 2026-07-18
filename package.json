@@ -1,0 +1,10 @@
+{
+  "name": "reiggums-whoop-mcp-v2",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=23.4" },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
